@@ -15,7 +15,7 @@ const SimpleFrom = () => {
                 <br/>
                 <input type="email" name="email"></input>
                 <br/>
-                <input type="text" name="phone"></input>
+                <input type="password" name="password"></input>
                 <br />
                <input type="submit"  value="submit"/>
             </form>
